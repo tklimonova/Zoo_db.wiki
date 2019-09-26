@@ -1,1 +1,1 @@
-![zoo_db_er_diagram](https://ibb.co/ydP4JLy)
+![zoo_db_er_diagram](https://i.imgur.com/leeIvXV.png)
